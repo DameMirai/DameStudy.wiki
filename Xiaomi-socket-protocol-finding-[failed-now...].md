@@ -71,3 +71,21 @@ Mediatek (Ex Ralink) MT6701을 사용한다고 하지만 ap모드로 사용가�
 보통 샤오미는 통신할떄 json형태를 사용하던 것 같던데 패킷만 봤을때는 json형태는 아닌듯 함
 혹 저게 암호화되어있다면... 덜덜... 일단 나중에 시간이 남을때 더 확인해 보기로...
 
+
+
+일단 다른 루트인 앱 디컴파일을 시도 해 보기로...
+
+![](http://i.imgur.com/7uUN8b0.png)
+
+역시나 프로가드가 적용되 있음...
+
+![](http://i.imgur.com/pVqj6mA.png)
+하지만 udp라는 것과 포트번호를 알고 있기에 그나마 쉽게 찾음...
+
+
+![](http://i.imgur.com/KYFgiyQ.png)
+하지만 주요 함수들이 다 복호화 실패...
+
+![](http://i.imgur.com/WOVXYqw.png)
+응?
+
